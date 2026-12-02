@@ -6,13 +6,14 @@
 
 ## Repository Hub Contents
 
-- [`profile/README.md`](profile/README.md): Public organization profile rendered on Gitea and GitHub.
-- [`ROADMAP.md`](ROADMAP.md): Authoritative Canopy ecosystem roadmap (Milestones P0–P7).
+- [`profile/README.md`](profile/README.md): Public organization profile rendered on GitHub and Gitea.
+- [`ARCHITECTURE.md`](ARCHITECTURE.md): Canonical ecosystem architecture and cross-repository interconnection model.
+- [`ROADMAP.md`](ROADMAP.md): Authoritative Canopy ecosystem roadmap (completed phases and active trajectory).
 - [`docs/plans/`](docs/plans/): Detailed milestone readiness, migration, and decoupling plans.
 - [`todo.txt`](todo.txt): Active ecosystem task checklist.
 
 ## Organization Repositories
 
-- [`canopy-homelab/nixos-core`](https://gitea.roadtotech.me/canopy-homelab/nixos-core) — NixOS host foundation, Core stack, `appctl` control plane, GitOps dispatcher.
-- [`canopy-homelab/ddns-monitor`](https://gitea.roadtotech.me/canopy-homelab/ddns-monitor) — WAN IP rotation monitor & Cloudflare DDNS daemon.
-- `kiskaadee/canopy-workloads` — Personal workload catalog (`~/Workloads`).
+- [`canopy-homelab/nixos-core`](https://github.com/canopy-homelab/nixos-core) — NixOS host foundation, Core stack, `appctl` control plane, GitOps dispatcher.
+- [`canopy-homelab/ddns-monitor`](https://github.com/canopy-homelab/ddns-monitor) — WAN IP rotation monitor & Cloudflare DDNS daemon.
+- `<user>/canopy-workloads` — Personal workload catalog (`~/Workloads`).
